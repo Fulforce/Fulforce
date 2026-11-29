@@ -41,9 +41,9 @@
       "githubUser": "Fulforce",
       "window": {
         "from": "2026-01-01",
-        "to": "2026-11-28"
+        "to": "2026-11-29"
       },
-      "collectedAt": "2026-11-28T00:41:34.261Z",
+      "collectedAt": "2026-11-29T23:19:49.796Z",
       "source": "github-public-api",
       "complete": false,
       "warnings": [
@@ -226,6 +226,6 @@
       }
     ],
     "themeName": "Middle-earth",
-    "lastUpdated": "2026-11-28T00:41:34.261Z"
+    "lastUpdated": "2026-11-29T23:19:49.796Z"
   }
 }
